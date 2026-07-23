@@ -90,10 +90,10 @@ fun_fact: "Turns coffee into commits ☕➡️💻"
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.shion.dev/api?username=zka-fdsfo&theme=dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true"/>
-<img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=zka-fdsfo&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact"/>
+<img height="180em" src="https://github-readme-stats.shion.dev/api?username=MullickZaidKhan&theme=dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true"/>
+<img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MullickZaidKhan&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact"/>
 
-<img src="https://streak-stats.demolab.com/?user=zka-fdsfo&theme=dark&hide_border=false" alt="streak stats" width="70%"/>
+<img src="https://streak-stats.demolab.com/?user=MullickZaidKhan&theme=dark&hide_border=false" alt="streak stats" width="70%"/>
 
 </div>
 
@@ -112,14 +112,14 @@ fun_fact: "Turns coffee into commits ☕➡️💻"
 ### 🏆 GitHub Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=zka-fdsfo&theme=radical&no-frame=false&no-bg=false&margin-w=4&row=1"/>
+<img src="https://github-profile-trophy.vercel.app/?username=MullickZaidKhan&theme=radical&no-frame=false&no-bg=false&margin-w=4&row=1"/>
 </div>
 
 ---
 
 <div align="center">
 
-[![](https://komarev.com/ghpvc/?username=zka-fdsfo&icon=0&color=1&style=for-the-badge&label=PROFILE+VIEWS)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=MullickZaidKhan&icon=0&color=1&style=for-the-badge&label=PROFILE+VIEWS)](https://visitcount.itsvg.in)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0F0F,100:1A1A1A&height=100&section=footer" width="100%"/>
 
