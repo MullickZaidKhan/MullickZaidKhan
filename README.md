@@ -6,6 +6,7 @@
 <a href="https://www.linkedin.com/in/mullick-zaid-khan-151077260"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/robot.svg" width="100%" alt="A cartoon robot walks around, says lines of code and goes back to work"/>
 
 <img src="assets/about.svg" width="100%" alt="Zaid builds AI apps and is learning system design"/>
 
