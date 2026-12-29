@@ -11,7 +11,7 @@
  
 <img src="assets/divider.svg" width="100%" alt=""/>
  
-<img src="assets/stack.svg" width="100%" alt="JavaScript, Python, Java, HTML5, React, Vue, Node.js, MongoDB, MySQL, Firebase, Socket.io, JWT, CUDA, Git, Figma, Blender, Canva"/>
+<img src="assets/streak.svg" width="100%" alt="My contributions and streaks as coffee mugs"/>
  
 <img src="assets/divider.svg" width="100%" alt=""/>
  
